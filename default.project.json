@@ -1,0 +1,62 @@
+{
+  "name": "BrickWorks",
+  "globIgnorePaths": ["**/*.md"],
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "BrickWorks": {
+        "$className": "Folder",
+        "Shared": { "$path": "src/shared" },
+        "Network": {
+          "$className": "Folder",
+          "RequestEdit": { "$className": "RemoteEvent" },
+          "EditResult": { "$className": "RemoteEvent" },
+          "SyncBuild": { "$className": "RemoteEvent" }
+        }
+      }
+    },
+    "ServerScriptService": {
+      "BrickWorks": { "$path": "src/server" }
+    },
+    "ServerStorage": {
+      "BrickWorks": {
+        "$className": "Folder",
+        "Tests": { "$path": "src/tests" }
+      }
+    },
+    "StarterPlayer": {
+      "$properties": {
+        "DevComputerMovementMode": "Scriptable",
+        "DevTouchMovementMode": "Scriptable"
+      },
+      "StarterPlayerScripts": {
+        "BrickWorks": { "$path": "src/client" },
+        "PlayerModule": { "$path": "src/playermodule/PlayerModule.luau" }
+      }
+    },
+    "Players": {
+      "$properties": { "CharacterAutoLoads": false }
+    },
+    "Workspace": {
+      "$properties": { "StreamingEnabled": false },
+      "BrickWorks": {
+        "$className": "Folder",
+        "AllocatedPlots": { "$className": "Folder" },
+        "ActiveTestRigs": { "$className": "Folder" }
+      }
+    },
+    "Lighting": {
+      "$properties": {
+        "Ambient": [0.42, 0.43, 0.46],
+        "OutdoorAmbient": [0.5, 0.51, 0.54],
+        "Brightness": 2.2,
+        "ClockTime": 13.5,
+        "GeographicLatitude": 35,
+        "GlobalShadows": true,
+        "FogColor": [0.2, 0.21, 0.24],
+        "FogStart": 180,
+        "FogEnd": 520
+      }
+    }
+  }
+}
